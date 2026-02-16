@@ -1,16 +1,15 @@
-# React + Vite
+# Travel Journal
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a simple yet elegant travel journal application that displays a collection of travel experiences. Each entry includes a destination photo, location with Google Maps integration, travel dates, and a brief description of the place visited.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Data-Driven Architecture**: Travel entries are stored in a centralized data file for easy management
+- **Responsive Design**: Clean and modern UI that adapts to different screen sizes
+- **Component-Based Structure**: Modular React components for maintainability
+- **Google Maps Integration**: Direct links to view locations on Google Maps
+- **Reusable Components**: Efficient rendering of multiple travel entries from data
 
-## React Compiler
+## Adding New Travel Entries
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+To add a new travel destination, simply add a new object to the `data.js` file:
