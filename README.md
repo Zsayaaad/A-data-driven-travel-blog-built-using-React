@@ -2,6 +2,8 @@
 
 This project is a simple yet elegant travel journal application that displays a collection of travel experiences. Each entry includes a destination photo, location with Google Maps integration, travel dates, and a brief description of the place visited.
 
+**Figma Design**: https://scrimba.com/links/figma-travel-journal-sap
+
 ## Features
 
 - **Data-Driven Architecture**: Travel entries are stored in a centralized data file for easy management
